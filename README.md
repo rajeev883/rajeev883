@@ -1,6 +1,10 @@
-![Rajeev Ranjan Yadav, Engineer: RAG systems, AI agents and computer vision](assets/banner.png)
+![Banner: the Indian flag among trees](assets/banner.jpg)
 
 <div align="center">
+
+# Rajeev Ranjan Yadav
+
+**Engineer** · RAG systems · AI agents · Computer vision
 
 **I build AI that shows its sources, asks before it acts, and is tested with real numbers.**
 
