@@ -6,7 +6,6 @@
 
 **Engineer** · RAG systems · AI agents · Computer vision
 
-**I build AI that shows its sources, asks before it acts, and is tested with real numbers.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rajeevry07883)
 [![Watch the demo](https://img.shields.io/badge/YouTube-Watch_demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/OUscSK6YCIc)
