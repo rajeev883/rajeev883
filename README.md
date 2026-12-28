@@ -23,7 +23,7 @@
 
 <table>
 <tr>
-<td width="42%"><a href="https://youtu.be/OUscSK6YCIc"><img src="https://raw.githubusercontent.com/rajeev883/enterprise-ai-assistant/main/docs/images/demo-video.jpg" alt="Demo video of the assistant waiting for approval of an email"></a></td>
+<td width="42%"><a href="https://youtu.be/OUscSK6YCIc"><img src="assets/project-assistant.svg" alt="Demo video of the assistant waiting for approval of an email"></a></td>
 <td>
 
 **[Enterprise AI Assistant](https://github.com/rajeev883/enterprise-ai-assistant)**
@@ -40,7 +40,7 @@ Answers from company documents, shows its sources, and asks a person before it s
 </td>
 </tr>
 <tr>
-<td width="42%"><a href="https://huggingface.co/spaces/rajeev4300/mtbiradsnet-demo"><img src="https://raw.githubusercontent.com/rajeev883/BI-RADS-Aware-Hybrid-Multi-Task-Network-for-Breast-Cancer-Detection-and-Segmentation/main/results/figures/cbis_ddsm.png" alt="Breast cancer model results before and after fine-tuning"></a></td>
+<td width="42%"><a href="https://huggingface.co/spaces/rajeev4300/mtbiradsnet-demo"><img src="assets/project-breast-cancer.svg" alt="Breast cancer model results before and after fine-tuning"></a></td>
 <td>
 
 **[Breast Cancer Detection and Segmentation](https://github.com/rajeev883/BI-RADS-Aware-Hybrid-Multi-Task-Network-for-Breast-Cancer-Detection-and-Segmentation)**
@@ -57,7 +57,7 @@ Research model that classifies a mammogram as suspicious or not and outlines the
 </td>
 </tr>
 <tr>
-<td width="42%"><a href="https://rice-length-detector.vercel.app/"><img src="https://raw.githubusercontent.com/rajeev883/ricelengthdetector01/main/docs/images/result.jpg" alt="Rice grains found and measured in a photo"></a></td>
+<td width="42%"><a href="https://rice-length-detector.vercel.app/"><img src="assets/project-rice.svg" alt="Rice grains found and measured in a photo"></a></td>
 <td>
 
 **[Rice Grain Length Detection](https://github.com/rajeev883/ricelengthdetector01)**
