@@ -32,7 +32,7 @@ Answers from company documents, shows its sources, and asks a person before it s
 
 `FastAPI` `LangGraph` `ChromaDB` `PostgreSQL` `Redis` `AWS`
 
-**[Demo video](https://youtu.be/OUscSK6YCIc)** · **[Code](https://github.com/rajeev883/enterprise-ai-assistant)**
+**[Website]([https://rice-length-detector.vercel.app/](https://raj-enterprise-assistant.duckdns.org/))** . **[Demo video](https://youtu.be/OUscSK6YCIc)** · **[Code](https://github.com/rajeev883/enterprise-ai-assistant)**
 
 </td>
 </tr>
