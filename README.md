@@ -7,6 +7,7 @@
 **Engineer** · RAG systems · AI agents · Computer vision
 
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-3F6212?style=for-the-badge)](https://rajeev-ranjan-yadav.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rajeevry07883)
 [![Watch the demo](https://img.shields.io/badge/YouTube-Watch_demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/OUscSK6YCIc)
 [![Try the model](https://img.shields.io/badge/Hugging_Face-Try_my_model-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/rajeev4300/mtbiradsnet-demo)
