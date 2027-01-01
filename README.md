@@ -19,6 +19,7 @@
 - 💼 **Open to AI, machine learning and software engineering roles**
 - 🔭 Latest project: **[AI Build-Fixer](https://github.com/rajeev883/ai-build-fixer)**, an agent that fixes failed builds and waits for a person to approve
 - 🎓 B.Tech in Electronics and Communication Engineering, 2026
+- 🌐 Portfolio: **[rajeev-ranjan-yadav.vercel.app](https://rajeev-ranjan-yadav.vercel.app)**
 
 ### 📌 Featured projects
 
