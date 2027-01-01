@@ -17,7 +17,7 @@
 ### 👋 About me
 
 - 💼 **Open to AI, machine learning and software engineering roles**
-- 🔭 Now building **[AI Build-Fixer](https://github.com/rajeev883/ai-build-fixer)**, an agent that explains failed builds and tests its own fixes
+- 🔭 Latest project: **[AI Build-Fixer](https://github.com/rajeev883/ai-build-fixer)**, an agent that fixes failed builds and waits for a person to approve
 - 🎓 B.Tech in Electronics and Communication Engineering, 2026
 
 ### 📌 Featured projects
@@ -37,6 +37,23 @@ Answers from company documents, shows its sources, and asks a person before it s
 `FastAPI` `LangGraph` `ChromaDB` `PostgreSQL` `Redis` `AWS`
 
 **[Website](https://raj-enterprise-assistant.duckdns.org/)** · **[Demo video](https://youtu.be/OUscSK6YCIc)** · **[Code](https://github.com/rajeev883/enterprise-ai-assistant)**
+
+</td>
+</tr>
+<tr>
+<td width="42%"><a href="https://www.youtube.com/watch?v=KDb7gyJpxh4"><img src="https://raw.githubusercontent.com/rajeev883/ai-build-fixer/main/docs/images/demo-video.png" alt="Demo video: an AI agent fixes a failed build"></a></td>
+<td>
+
+**[AI Build-Fixer](https://github.com/rajeev883/ai-build-fixer)**
+
+Finds out why a GitHub Actions build failed, tests a fix in a closed Docker container, and opens a pull request for a person to approve.
+
+- Found the right cause in **27 of 30** builds broken on purpose, and in 8 of the 10 kept hidden during development
+- Wrote a working fix, proven by the tests, for **16 of the 18** builds that needed one
+
+`LangGraph` `MCP` `FastAPI` `PostgreSQL` `Docker` `Grafana`
+
+**[Demo video](https://www.youtube.com/watch?v=KDb7gyJpxh4)** · **[Code](https://github.com/rajeev883/ai-build-fixer)**
 
 </td>
 </tr>
